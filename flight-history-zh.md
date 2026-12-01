@@ -27,7 +27,7 @@ pageClass: flight-history-page
 | 8   | 2023/01/19 | 2023/01/24 | TPE<br>HND | NRT<br>TSA | Peach<br>China Airlines | MM620<br>CI223 | A320neo<br>A330-300 | ME | 初次獨旅與過年 |
 | 9   | 2024/02/13 | 2024/02/19 | TPE<br>NRT | NRT<br>TPE | Starlux<br>Starlux | JX800<br>JX801 | A350-900<br>A350-900 | Ray | 初次自己過年 feat傑胖與浩正 |
 | 10  | 2024/04/13 | 2024/04/17 | TPE<br>BKK | BKK<br>TPE | EVA<br>EVA | BR75<br>BR68 | B777-300ER<br>B777-300ER | Ray | 初次泰國潑水節 feat昌s |
-| 11  | 2024/08/31 | 2024/09/06 | TPE<br>KUL | KUL<br>TPE | AirAsia X<br>Starlux | D7379<br>JX726 | A330-300 (推定；待確認)<br>A321neo | Ray | 初次KL遊 feat建 |
+| 11  | 2024/08/31 | 2024/09/06 | TPE<br>KUL | KUL<br>TPE | AirAsia X<br>Starlux | D7379<br>JX726 | A330-300<br>A321neo | Ray | 初次KL遊 feat建 |
 | 12  | 2024/10/02 | 2024/10/06 | TPE<br>FUK | FUK<br>TPE | Starlux<br>Starlux | JX840<br>JX841 | A321neo<br>A321neo | Family | 恕娘臨時起意出國 |
 | 13  | 2024/10/08 | 2024/10/23 | TPE<br>CTS | NRT<br>TPE | Scoot<br>EVA | TR892<br>BR195 | B787-8<br>B787-10 | Ray | 北海到東北long stay |
 | 14* | 2024/10/15 | 2024/10/15 | CTS        | SDJ        | ANA | NH1224 | B737-800 | Ray | 初次日本國內線 |
@@ -71,7 +71,7 @@ pageClass: flight-history-page
 | 18  | 2024/02/19   | NRT       | TPE      | Starlux | JX801 | A350-900 | Ray | 初次自己過年 feat傑胖與浩正 |
 | 19  | 2024/04/13   | TPE       | BKK      | EVA | BR75 | B777-300ER | Ray | 初次泰國潑水節 feat昌s |
 | 20  | 2024/04/17   | BKK       | TPE      | EVA | BR68 | B777-300ER | Ray | 初次泰國潑水節 feat昌s |
-| 21  | 2024/08/31   | TPE       | KUL      | AirAsia X | D7379 | A330-300 (推定；待確認) | Ray | 初次KL遊 feat建 |
+| 21  | 2024/08/31   | TPE       | KUL      | AirAsia X | D7379 | A330-300 | Ray | 初次KL遊 feat建 |
 | 22  | 2024/09/06   | KUL       | TPE      | Starlux | JX726 | A321neo | Ray | 初次KL遊 feat建 |
 | 23  | 2024/10/02   | TPE       | FUK      | Starlux | JX840 | A321neo | Family | 恕娘臨時起意出國 |
 | 24  | 2024/10/06   | FUK       | TPE      | Starlux | JX841 | A321neo | Family | 恕娘臨時起意出國 |
