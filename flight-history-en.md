@@ -32,7 +32,7 @@ pageClass: flight-history-page
 | 13  | 2024/10/08 | 2024/10/23 | TPE<br>CTS | NRT<br>TPE | Scoot<br>EVA | TR892<br>BR195 | B787-8<br>B787-10 | Ray | Hokkaido to Tohoku Long Stay |
 | 14* | 2024/10/15 | 2024/10/15 | CTS        | SDJ        | ANA | NH1224 | B737-800 | Ray | First Japan Domestic Flight |
 | 15  | 2024/12/18 | 2024/12/24 | TPE<br>NGO | NGO<br>TPE | JAL<br>JAL | JL8670<br>JL8671 | B737-800<br>B737-800 | Ray | 8th Anniversary Hokuriku Trip |
-| 16  | 2025/04/10 | 2025/04/16 | TPE<br>BKK | DMK<br>TPE | Thai Lion<br>Thai Airways | SL395<br>TG636 | B737-900ER<br>A320 | Ray | Thailand Food Trip feat. Mushroom |
+| 16  | 2025/04/10 | 2025/04/16 | TPE<br>BKK | DMK<br>TPE | Thai Lion<br>Thai Airways | SL395<br>TG636 | B737-800<br>A320 | Ray | Thailand Food Trip feat. Mushroom |
 | 17  | 2025/04/28 | 2025/05/04 | TPE<br>KUL | KUL<br>TPE | Starlux<br>Malaysia Airlines | JX725<br>MH366 | A321neo<br>B737-800 | ME | Spontaneous Malaysia Trip |
 | 18  | 2026/01/08 | 2026/01/11 | TPE<br>OKA | OKA<br>TPE | Tiger<br>Tiger | IT232<br>IT231 | A320neo<br>A320neo | Ray | Okinawa Quick Flash |
 | 19  | 2026/02/16 | 2026/02/23 | TSA<br>HND | HND<br>TSA | ANA<br>EVA | NH854<br>BR191 | B787-9<br>B787-10 | Family | CNY Niigata Kusatsu Trip |
@@ -80,7 +80,7 @@ pageClass: flight-history-page
 | 27  | 2024/10/23   | NRT       | TPE      | EVA | BR195 | B787-10 | Ray | Hokkaido to Tohoku Long Stay |
 | 28  | 2024/12/18   | TPE       | NGO      | JAL | JL8670 | B737-800 | Ray | 8th Anniversary Hokuriku Trip |
 | 29  | 2024/12/24   | NGO       | TPE      | JAL | JL8671 | B737-800 | Ray | 8th Anniversary Hokuriku Trip |
-| 30  | 2025/04/10   | TPE       | DMK      | Thai Lion | SL395 | B737-900ER | Ray | Thailand Food Trip feat. Mushroom |
+| 30  | 2025/04/10   | TPE       | DMK      | Thai Lion | SL395 | B737-800 | Ray | Thailand Food Trip feat. Mushroom |
 | 31  | 2025/04/16   | BKK       | TPE      | Thai Airways | TG636 | A320 | Ray | Thailand Food Trip feat. Mushroom |
 | 32  | 2025/04/28   | TPE       | KUL      | Starlux | JX725 | A321neo | ME | Spontaneous Malaysia Trip |
 | 33  | 2025/05/04   | KUL       | TPE      | Malaysia Airlines | MH366 | B737-800 | ME | Spontaneous Malaysia Trip |
